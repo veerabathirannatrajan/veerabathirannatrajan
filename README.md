@@ -11,8 +11,8 @@
 <!--PROJECTS_START-->
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/veerabathirannatrajan/evidence_Integrity_system"><img src="assets/p1.svg" alt="evidence_Integrity_system"/></a></td>
-<td width="50%"><a href="https://github.com/veerabathirannatrajan/Evidence_Integrity_System_API"><img src="assets/p2.svg" alt="Evidence_Integrity_System_API"/></a></td>
+<td width="50%"><a href="https://github.com/veerabathirannatrajan/evidence_Integrity_system_app"><img src="assets/p1.svg" alt="evidence_Integrity_system_app"/></a></td>
+<td width="50%"><a href="https://github.com/veerabathirannatrajan/Evidence_Integrity_System-Backend"><img src="assets/p2.svg" alt="Evidence_Integrity_System-Backend"/></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/veerabathirannatrajan/E-Commerce-App"><img src="assets/p3.svg" alt="E-Commerce-App"/></a></td>
