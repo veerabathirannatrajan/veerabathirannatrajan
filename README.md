@@ -1,161 +1,78 @@
-<img src="assets/top.svg" width="100%" alt="Veera"/>
+<img src="assets/room.svg" width="100%" alt="room"/>
 
-<br clear="both">
+<p align="center"><sub>The window shows the weather where I live. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub></p>
 
+<img src="assets/about.svg" width="100%" alt="about"/>
 
+<img src="assets/stats.svg" width="100%" alt="stats"/>
 
-###
+<img src="assets/h_projects.svg" width="100%" alt="projects"/>
 
+<!--PROJECTS_START-->
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/veerabathirannatrajan/evidence_Integrity_system"><img src="assets/p1.svg" alt="evidence_Integrity_system"/></a></td>
+<td width="50%"><a href="https://github.com/veerabathirannatrajan/Evidence_Integrity_System_API"><img src="assets/p2.svg" alt="Evidence_Integrity_System_API"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/veerabathirannatrajan/E-Commerce-App"><img src="assets/p3.svg" alt="E-Commerce-App"/></a></td>
+<td width="50%"><a href="https://github.com/veerabathirannatrajan/E-Commerce-App-BACKEND"><img src="assets/p4.svg" alt="E-Commerce-App-BACKEND"/></a></td>
+</tr>
+</table>
+<!--PROJECTS_END-->
 
+<img src="assets/h_city.svg" width="100%" alt="city"/>
 
-###
+<img src="assets/city.svg" width="100%" alt="contribution city"/>
 
-<h1 align="left">About me</h1>
+<p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
 
-###
-
-<br clear="both">
-
-<img align="right" height="200" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif"  />
-
-###
-
-<p align="left">✨ CSE student & developer<br>💻 Interests: Full-stack development, Flutter, backend APIs<br>🤖 Exploring: AI applications<br>📚 Currently learning: System design, scalable architectures<br>🎯 Goals: Build impactful products and grow as a software engineer<br>🎲 Fun fact: Code works… until I deploy it 😄</p>
-
-###
-
-<h2 align="left">💻 Skills</h2>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="50" alt="flutter logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/dart/0175C2" height="50" alt="dart logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/c++/00599C" height="50" alt="cplusplus logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="50" alt="django logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="docker logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="50" alt="fastapi logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="50" alt="figma logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50" alt="github logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="50" alt="gitlab logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5 logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="50" alt="googlecloud logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="50" alt="matlab logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="mysql logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="nextjs logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="nodejs logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="50" alt="npm logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="50" alt="opencv logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="postgresql logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="typescript logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="50" alt="blender logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="50" alt="unity logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="vscode logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="50" alt="visualstudio logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="50" alt="angularjs logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/android/3DDC84" height="50" alt="android logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="50" alt="firebase logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="java logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="50" alt="flask logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="50" alt="express logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50" alt="mongodb logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="50" alt="sqlserver logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/threedotjs/049EF4" height="50" alt="react three fiber logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" height="50" alt="huggingface logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/langchain/00A67E" height="50" alt="langchain logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/googlegemini/4285F4" height="50" alt="gemini logo"  />
-</div>
-
-###
-
-<h2 align="left">Get in Touch👇🏼</h2>
-
-###
-
-<div align="left">
-  <a href="mailto:veerabathirannatrajan@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/veera-bathiran/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/_veera.exe/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-  </a>
-  <a href="https://gitlab.com/veerabathirannatrajan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FC6D26&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gitlab logo"  />
-  </a>
-</div>
-
-###
-
-<img src="https://raw.githubusercontent.com/veerabathirannatrajan/veerabathirannatrajan/output/snake.svg" alt="Snake animation" />
-
-###
+<img src="assets/h_skills.svg" width="100%" alt="skills"/>
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=veerabathirannatrajan.veerabathirannatrajan&"  />
+  <img src="https://cdn.simpleicons.org/flutter/d4d4d4" height="44" alt="flutter" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dart/d4d4d4" height="44" alt="dart" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openjdk/d4d4d4" height="44" alt="openjdk" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python/d4d4d4" height="44" alt="python" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/d4d4d4" height="44" alt="cplusplus" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/d4d4d4" height="44" alt="javascript" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/d4d4d4" height="44" alt="typescript" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/d4d4d4" height="44" alt="react" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/d4d4d4" height="44" alt="nextdotjs" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/angular/d4d4d4" height="44" alt="angular" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/threedotjs/d4d4d4" height="44" alt="threedotjs" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/d4d4d4" height="44" alt="nodedotjs" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/d4d4d4" height="44" alt="express" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/flask/d4d4d4" height="44" alt="flask" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/django/d4d4d4" height="44" alt="django" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/fastapi/d4d4d4" height="44" alt="fastapi" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb/d4d4d4" height="44" alt="mongodb" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/d4d4d4" height="44" alt="mysql" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/d4d4d4" height="44" alt="postgresql" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/firebase/d4d4d4" height="44" alt="firebase" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlecloud/d4d4d4" height="44" alt="googlecloud" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/d4d4d4" height="44" alt="docker" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/d4d4d4" height="44" alt="git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/d4d4d4" height="44" alt="github" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gitlab/d4d4d4" height="44" alt="gitlab" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/d4d4d4" height="44" alt="figma" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/npm/d4d4d4" height="44" alt="npm" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/android/d4d4d4" height="44" alt="android" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/unity/d4d4d4" height="44" alt="unity" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/blender/d4d4d4" height="44" alt="blender" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/opencv/d4d4d4" height="44" alt="opencv" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface/d4d4d4" height="44" alt="huggingface" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langchain/d4d4d4" height="44" alt="langchain" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/d4d4d4" height="44" alt="googlegemini" />&nbsp;&nbsp;
 </div>
 
-###
-
-###
-
-<h2 align="left">📈 MY STATS</h2>
-
-###
+<img src="assets/h_contact.svg" width="100%" alt="contact"/>
 
 <div align="center">
-  <img src="https://github-readme-stats-psi-five.vercel.app/api?username=veerabathirannatrajan&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats-psi-five.vercel.app/api/top-langs?username=veerabathirannatrajan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+
+<a href="mailto:veerabathirannatrajan@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a1a1a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111" alt="Gmail"/></a>
+<a href="https://www.linkedin.com/in/veera-bathiran/"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/_veera.exe/"><img src="https://img.shields.io/badge/Instagram-1a1a1a?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111" alt="Instagram"/></a>
+<a href="https://gitlab.com/veerabathirannatrajan"><img src="https://img.shields.io/badge/GitLab-1a1a1a?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=111" alt="GitLab"/></a>
+
 </div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=veerabathirannatrajan&theme=dracula&hide_border=true&area=true" width="100%" alt="activity graph"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="footer"/>
