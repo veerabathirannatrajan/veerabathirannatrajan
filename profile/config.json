@@ -1,0 +1,48 @@
+{
+  "username": "veerabathirannatrajan",
+  "shortName": "VEERA",
+  "role": "CSE student building full-stack & Flutter apps",
+  "location": "Chennai, India",
+  "photo": "profile/assets/photo.png",
+  "loopSeconds": 12.5,
+  "about": [
+    { "message": "feat: building Flutter apps with APIs", "date": "today" },
+    { "message": "learn: system design and scalable architectures", "date": "this week" },
+    { "message": "ship: E-Commerce app with its own backend", "date": "last month" },
+    { "message": "init: started coding as a CSE student", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "SQL Server", "icon": "microsoftsqlserver", "fallback": "db" },
+    { "name": "Git", "icon": "git" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "Hugging Face", "icon": "huggingface" }
+  ],
+  "projects": [
+    { "name": "evidence_Integrity_system", "url": "https://github.com/veerabathirannatrajan/evidence_Integrity_system", "description": "Flutter app for keeping digital evidence verifiable and tamper-evident.", "language": "Dart", "tags": ["flutter", "security", "mobile"] },
+    { "name": "Evidence_Integrity_System-BACKEND", "url": "https://github.com/veerabathirannatrajan/Evidence_Integrity_System-BACKEND", "description": "REST API behind the evidence integrity app: storage, hashing and checks.", "language": "JavaScript", "tags": ["node", "api", "hashing"] },
+    { "name": "E-Commerce-App", "url": "https://github.com/veerabathirannatrajan/E-Commerce-App", "description": "Cross-platform shopping app with product browsing, cart and checkout.", "language": "Dart", "tags": ["flutter", "ecommerce", "ui"] },
+    { "name": "E-Commerce-App-BACKEND", "url": "https://github.com/veerabathirannatrajan/E-Commerce-App-BACKEND", "description": "Backend services for the e-commerce app: catalogue, users and orders.", "language": "JavaScript", "tags": ["node", "rest", "database"] }
+  ],
+  "links": [
+    { "name": "Instagram", "handle": "@_veera.exe", "url": "https://www.instagram.com/_veera.exe/", "icon": "instagram" },
+    { "name": "GitHub", "handle": "@veerabathirannatrajan", "url": "https://github.com/veerabathirannatrajan", "icon": "github" },
+    { "name": "LinkedIn", "handle": "in/veera-bathiran", "url": "https://www.linkedin.com/in/veera-bathiran/", "icon": "linkedin", "fallback": "in" },
+    { "name": "Email", "handle": "say hello", "url": "mailto:veerabathirannatrajan@gmail.com", "icon": "gmail", "fallback": "mail" }
+  ],
+  "theme": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "text2": "#7A5E5A", "sq": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark":  { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "text2": "#A98F8B", "sq": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
