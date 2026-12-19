@@ -55,17 +55,17 @@
   },
   {
    "id": "stats",
-   "alt": "Stats: 412 commits, 9 pull requests, 4 issues, 3 stars, 14 repositories.",
+   "alt": "Stats: 173 commits, 1 pull requests, 0 issues, 0 stars, 16 repositories.",
    "width": "49%"
   },
   {
    "id": "languages",
-   "alt": "Languages: Dart 42%, JavaScript 31%, Python 15%, C++ 7%, Other 5%",
+   "alt": "Languages: TypeScript 47%, Dart 24%, Python 15%, JavaScript 7%, Other 7%",
    "width": "49%"
   },
   {
    "id": "streak",
-   "alt": "Contributions over the past year: 893 total, current streak 3 days, longest streak 19 days.",
+   "alt": "Contributions over the past year: 129 total, current streak 2 days, longest streak 5 days.",
    "width": "100%"
   },
   {
