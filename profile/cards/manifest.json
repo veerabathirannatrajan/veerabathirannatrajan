@@ -1,4 +1,7 @@
 {
+ "modes": [
+  "light"
+ ],
  "rows": [
   [
    "header"
@@ -40,27 +43,27 @@
  "cards": [
   {
    "id": "header",
-   "alt": "VEERA: CSE student building full-stack & Flutter apps, Chennai, India. Photo and name drawn as grids of squares.",
+   "alt": "VEERA: CSE student & developer, Chennai, India. Photo and name drawn as grids of squares.",
    "width": "100%"
   },
   {
    "id": "about",
-   "alt": "About me as a git log: feat: building Flutter apps with APIs (today); learn: system design and scalable architectures (this week); ship: E-Commerce app with its own backend (last month); init: started coding as a CSE student (2024)",
+   "alt": "About me as code: CSE student & developer. Interests: Full-stack development, Flutter, backend APIs. Exploring: AI applications. Learning: System design, scalable architectures. Goals: Build impactful products and grow as a software engineer. Fun fact: Code works... until I deploy it.",
    "width": "100%"
   },
   {
    "id": "stack",
-   "alt": "Tech stack: Flutter, Dart, Python, C++, Java, React, Three.js, Node.js, Express, Flask, MongoDB, Firebase, SQL Server, Git, LangChain, Hugging Face",
+   "alt": "Skills and tech stack: Languages: C++, Python, Java, Dart, JavaScript, TypeScript, HTML5, MATLAB. Frontend & Mobile: Flutter, React, Three Fiber, Next.js, Angular, Android, Figma, Cross-platform dev, Responsive UI/UX. Backend & APIs: Node.js, Express, Flask, Django, FastAPI, npm, REST APIs, JSON, HTTP. Databases & Cloud: MongoDB Atlas, MySQL, PostgreSQL, SQL Server, Firebase, Google Cloud, NoSQL, ChromaDB. AI / ML: OpenCV, Hugging Face, LangChain, Gemini API, Computer Vision, Depth Estimation, Fine-tuning, RAG, Prompt Engineering. Tools & Engines: Git, GitHub, GitLab, Docker, VS Code, Visual Studio, Unity, Blender. Core CS concepts: Data Structures & Algorithms, OOP, SDLC, API integration",
    "width": "100%"
   },
   {
    "id": "stats",
-   "alt": "Stats: 173 commits, 1 pull requests, 0 issues, 0 stars, 16 repositories.",
+   "alt": "Stats: 109 commits, 0 pull requests and 0 issues in the past year; 0 stars and 16 repositories in total.",
    "width": "49%"
   },
   {
    "id": "languages",
-   "alt": "Languages: TypeScript 47%, Dart 24%, Python 15%, JavaScript 7%, Other 7%",
+   "alt": "Languages (share of repositories): JavaScript 29%, TypeScript 29%, Dart 21%, Python 14%, Other 7%",
    "width": "49%"
   },
   {
@@ -75,51 +78,51 @@
   },
   {
    "id": "project-1",
-   "alt": "evidence_Integrity_system: Flutter app for keeping digital evidence verifiable and tamper-evident. Language: Dart. Tags: flutter, security, mobile.",
+   "alt": "evidence_Integrity_system_app. Dart, 0 stars, updated Apr 2026.",
    "width": "49%",
-   "href": "https://github.com/veerabathirannatrajan/evidence_Integrity_system"
+   "href": "https://github.com/veerabathirannatrajan/evidence_Integrity_system_app"
   },
   {
    "id": "project-2",
-   "alt": "Evidence_Integrity_System-BACKEND: REST API behind the evidence integrity app: storage, hashing and checks. Language: JavaScript. Tags: node, api, hashing.",
+   "alt": "Evidence_Integrity_System-Backend. JavaScript, 0 stars, updated Apr 2026.",
    "width": "49%",
-   "href": "https://github.com/veerabathirannatrajan/Evidence_Integrity_System-BACKEND"
+   "href": "https://github.com/veerabathirannatrajan/Evidence_Integrity_System-Backend"
   },
   {
    "id": "project-3",
-   "alt": "E-Commerce-App: Cross-platform shopping app with product browsing, cart and checkout. Language: Dart. Tags: flutter, ecommerce, ui.",
+   "alt": "E-Commerce-App. Dart, 0 stars, updated Jan 2026.",
    "width": "49%",
    "href": "https://github.com/veerabathirannatrajan/E-Commerce-App"
   },
   {
    "id": "project-4",
-   "alt": "E-Commerce-App-BACKEND: Backend services for the e-commerce app: catalogue, users and orders. Language: JavaScript. Tags: node, rest, database.",
+   "alt": "E-Commerce-App-BACKEND. JavaScript, 0 stars, updated Mar 2026.",
    "width": "49%",
    "href": "https://github.com/veerabathirannatrajan/E-Commerce-App-BACKEND"
   },
   {
    "id": "link-1",
-   "alt": "Instagram: @_veera.exe",
+   "alt": "Email: Send an email",
    "width": "23%",
-   "href": "https://www.instagram.com/_veera.exe/"
+   "href": "mailto:veerabathirannatrajan@gmail.com"
   },
   {
    "id": "link-2",
-   "alt": "GitHub: @veerabathirannatrajan",
-   "width": "23%",
-   "href": "https://github.com/veerabathirannatrajan"
-  },
-  {
-   "id": "link-3",
    "alt": "LinkedIn: in/veera-bathiran",
    "width": "23%",
    "href": "https://www.linkedin.com/in/veera-bathiran/"
   },
   {
-   "id": "link-4",
-   "alt": "Email: say hello",
+   "id": "link-3",
+   "alt": "Instagram: @_veera.exe",
    "width": "23%",
-   "href": "mailto:veerabathirannatrajan@gmail.com"
+   "href": "https://www.instagram.com/_veera.exe/"
+  },
+  {
+   "id": "link-4",
+   "alt": "GitLab: @veerabathirannatrajan",
+   "width": "23%",
+   "href": "https://gitlab.com/veerabathirannatrajan"
   },
   {
    "id": "footer",

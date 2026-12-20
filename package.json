@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "fetch": "node profile/fetch.mjs",
+    "fetch:public": "node profile/fetch-public.mjs",
     "render": "node profile/render.mjs",
     "check": "node profile/check.mjs",
     "preview": "node profile/preview.mjs --serve",

@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const { rows, cards } = JSON.parse(await fs.readFile(path.join(ROOT, 'profile/cards/manifest.json'), 'utf8'));
+const { rows, cards, modes } = JSON.parse(await fs.readFile(path.join(ROOT, 'profile/cards/manifest.json'), 'utf8'));
 const byId = Object.fromEntries(cards.map(c => [c.id, c]));
 const inline = process.argv.includes('--inline');
 
@@ -30,7 +30,7 @@ section{width:896px;max-width:100%;box-sizing:border-box;border-radius:10px;padd
 section.light{background:#fff;color:#1f2328}section.dark{background:#0d1117;color:#e6edf3}
 h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 12px}
 .readme p{margin:0 0 16px;text-align:center;line-height:0}.readme img{max-width:100%;height:auto;vertical-align:top}.readme p img+img,.readme p a+a,.readme p picture+picture{margin-left:.5%}</style></head>
-<body>${await panel('light')}${await panel('dark')}</body></html>`;
+<body>${(await Promise.all(modes.map(panel))).join('')}</body></html>`;
 const out = path.join(ROOT, 'profile', inline ? 'preview.inline.html' : 'preview.html');
 await fs.writeFile(out, page);
 console.log('Wrote', path.relative(ROOT, out));
