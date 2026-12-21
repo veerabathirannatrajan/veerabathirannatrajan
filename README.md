@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<img src="profile/cards/stats-light.svg" alt="Stats: 116 commits, 0 pull requests and 0 issues in the past year; 0 stars and 16 repositories in total." width="49%">
+<img src="profile/cards/stats-light.svg" alt="Stats: 117 commits, 0 pull requests and 0 issues in the past year; 0 stars and 16 repositories in total." width="49%">
 <img src="profile/cards/languages-light.svg" alt="Languages (share of code): TypeScript 47%, Dart 24%, Python 15%, JavaScript 7%, Other 7%" width="49%">
 </p>
 
 <p align="center">
-<img src="profile/cards/streak-light.svg" alt="Contributions over the past year: 130 total, current streak 3 days, longest streak 5 days." width="100%">
+<img src="profile/cards/streak-light.svg" alt="Contributions over the past year: 131 total, current streak 3 days, longest streak 5 days." width="100%">
 </p>
 
 <p align="center">
